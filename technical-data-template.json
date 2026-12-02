@@ -1,0 +1,20 @@
+{
+  "format": "steel-horse-technical-data",
+  "version": 1,
+  "records": [
+    {
+      "bikeId": "",
+      "make": "",
+      "model": "",
+      "year": "",
+      "variant": "",
+      "name": "",
+      "value": "",
+      "unit": "",
+      "description": "",
+      "source": "",
+      "page": "",
+      "category": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 120" role="img" aria-labelledby="title">
+  <title id="title">Steel Horse – stählerner Cruiser</title>
+  <defs>
+    <linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#f3f5f2"/><stop offset=".48" stop-color="#929b99"/><stop offset=".7" stop-color="#e1e5e2"/><stop offset="1" stop-color="#59615f"/></linearGradient>
+    <linearGradient id="ember" x2=".8" y2="1"><stop stop-color="#ff985a"/><stop offset="1" stop-color="#a63e1c"/></linearGradient>
+  </defs>
+  <g stroke="url(#chrome)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A classic cruiser chassis anchors the mark -->
+    <g fill="#111415" stroke-width="4"><circle cx="43" cy="88" r="26"/><circle cx="43" cy="88" r="19" fill="none" stroke-width="2"/><circle cx="43" cy="88" r="4"/><circle cx="205" cy="88" r="26"/><circle cx="205" cy="88" r="19" fill="none" stroke-width="2"/><circle cx="205" cy="88" r="4"/></g>
+    <g fill="none" stroke-width="3"><path d="m43 88 43-34 34 34h47l38-39 10 39M86 54 75 29m0 12-18-2m18 2 15 13m68 19 24-44m-27 23 30 21M105 87 90 101h47l-16-14m-33 14-10 8m47-8 13 8m37-22 26 3M43 88l-17 2m64 13h63m-58 5h53"/></g>
+    <!-- The horse's head grows from the tank; mane lines read as forged plates -->
+    <path d="M91 52c7-17 19-25 34-28l-3-15 13 9 10-13 2 18c13 3 21 9 28 20l-12 11-22-1-12 8-29-2z" fill="#202526" stroke-width="3"/>
+    <path d="m126 25 8-8 5 10m8-1 6-7 2 11m6 1 7-5 1 10" fill="none" stroke="url(#ember)" stroke-width="3"/>
+    <path d="M151 30c12 2 20 8 26 17l-13 9-17-1-10 7-25-3 3-10c8-12 19-18 36-19z" fill="url(#chrome)" stroke-width="2.5"/>
+    <path d="m163 43 15 4-12 5m-11-13-7 4" fill="none" stroke="#252a2b" stroke-width="2.5"/>
+    <circle cx="158" cy="37" r="2.5" fill="#f0783e" stroke="none"/>
+    <path d="M88 56c10-15 24-21 39-22l-5 13-13 12 23 27H98l-13-13z" fill="#24292a" stroke-width="2.5"/>
+    <path d="m99 62 17 1 18 23m-23-21-9 22m25-15 18 15m-38 0h44" fill="none" stroke-width="3"/>
+    <path d="m182 49 18-3 8 8m-7 7 11 4v11h-14" fill="none" stroke="#f0783e" stroke-width="3"/>
+  </g>
+</svg>
