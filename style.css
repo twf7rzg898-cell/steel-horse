@@ -108,3 +108,59 @@ button.danger:hover{background:var(--danger-button-bg)!important;color:var(--dan
 
 /* iPhone safe area and compact mobile controls */
 @media(max-width:760px){header{height:calc(64px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(14px,env(safe-area-inset-right,14px)) 0 max(14px,env(safe-area-inset-left,14px))}main{padding-left:max(14px,env(safe-area-inset-left,14px));padding-right:max(14px,env(safe-area-inset-right,14px));padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}button{padding:9px 11px!important;font-size:12px!important;min-height:40px}#mainNav button{min-height:46px;padding:8px 3px!important;font-size:10px!important;gap:4px}#mainNav button span{font-size:16px}.header-actions button{width:38px;height:38px;min-height:38px;padding:0!important}.header-actions #install{min-width:88px;height:34px;font-size:10px!important;padding:0 8px!important}.interval-actions button{min-height:38px}.pdf-quicklinks button,.tile-order button,.photo-button,.edit-bike,.chip-remove{min-height:28px!important;padding:5px 8px!important;font-size:11px!important}.close{min-height:38px;width:38px;padding:0!important}.actions button{min-height:40px;padding:9px 12px!important}}
+/* iPhone refinements: safe-area spacing, controlled photo scale and compact navigation */
+@media(max-width:760px){header{height:calc(78px + env(safe-area-inset-top,0px));padding:calc(env(safe-area-inset-top,0px) + 10px) max(14px,env(safe-area-inset-right,14px)) 0 max(14px,env(safe-area-inset-left,14px))}.brand{min-width:0;gap:8px}.brand-name{font-size:clamp(15px,4vw,18px);letter-spacing:.13em}.cruiser-mark{width:76px;height:48px;flex:none}#mainNav{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:17px 0 23px}#mainNav button{min-height:70px;padding:10px 6px!important;font-size:12px!important;gap:6px}#mainNav button span{font-size:20px}.metrics{gap:7px;margin:10px 0 18px}.metric{padding:10px 12px;border-radius:12px}.metric small{font-size:9px;letter-spacing:.04em;margin-bottom:4px}.metric b{font-size:16px}.bike{grid-template-columns:1fr}.bike-photo{grid-row:1;width:100%;height:clamp(210px,58vw,300px);min-height:0;align-self:center;aspect-ratio:16/10}.bike-photo img{object-fit:contain;transform-origin:center center}.head.maintenance-actions,.head.tech-actions{display:grid;grid-template-columns:1fr;gap:7px;align-items:start}.head.maintenance-actions>h2,.head.tech-actions>h2{margin:0}.maintenance-actions .button-row,.tech-actions .button-row{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.maintenance-actions .button-row button,.tech-actions .button-row button{width:auto;min-height:38px;padding:7px 8px!important;font-size:11px!important;white-space:normal;line-height:1.2}.maintenance-actions .button-row button:first-child{grid-column:1/-1}.favorite-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.favorite-card{padding:13px;gap:7px;min-width:0;cursor:default}.favorite-card.favorite-clickable{cursor:pointer}.favorite-emoji{font-size:25px;line-height:1}.favorite-card .entry-type{font-size:9px;overflow-wrap:anywhere}.favorite-card b{font-size:13px;overflow-wrap:anywhere}.favorite-card p{font-size:11px}.favorite-icon-edit{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:6px}.favorite-icon-edit input{width:58px;padding:5px;text-align:center}.pdf-toolbar{display:grid;gap:8px;margin:10px 0}.pdf-nav-tools,.pdf-zoom-tools,.pdf-search-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:#202324;border:1px solid var(--line);padding:8px;border-radius:11px}.pdf-nav-tools button,.pdf-zoom-tools button,.pdf-search-tools button{min-height:36px;padding:7px 9px!important;font-size:11px!important}.pdf-page-jump{gap:5px;font-size:11px}.pdf-page-jump input{width:55px;padding:7px}.pdf-nav-tools #pdfPageLabel{font-size:11px;margin:auto}.pdf-zoom-tools{justify-content:center}.pdf-zoom-tools #pdfZoomLabel{min-width:48px;text-align:center;color:var(--orange);font-weight:750}.pdf-search-tools input{flex:1;min-width:130px;padding:9px;font-size:12px}.pdf-page-wrap{max-height:62vh;padding:8px}.photo-scale{position:absolute;left:9px;bottom:9px;z-index:2;display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:#101112d9;color:#eee;font-size:10px}.photo-scale input{width:74px;padding:0;accent-color:var(--orange)}.photo-button{z-index:3;right:9px;bottom:9px}.photo-scale{right:52px}}
+.pdf-toolbar{display:grid;gap:8px;margin:12px 0}.pdf-nav-tools,.pdf-zoom-tools,.pdf-search-tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;background:#202324;border:1px solid var(--line);padding:9px;border-radius:11px}.pdf-page-wrap canvas{display:block;max-width:100%;height:auto}.bike-photo{overflow:hidden}.bike-photo img{object-fit:contain;transform-origin:center center}.favorite-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+# Final responsive refinements for iPhone safe areas and touch layouts
+header{padding-top:env(safe-area-inset-top);height:calc(78px + env(safe-area-inset-top));backdrop-filter:none;background:#101112;}
+.cruiser-mark{width:clamp(92px,22vw,190px);height:auto;max-height:58px;object-fit:contain;filter:none;}
+#mainNav{grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px;}
+#mainNav button{min-height:76px;padding:15px 12px;font-size:15px;}
+.metrics{gap:9px;margin:20px 0 42px;}
+.metric{padding:14px 16px;min-height:88px;}
+.metric small{font-size:10px;letter-spacing:.1em;}
+.metric b{font-size:22px;margin-top:8px;}
+.favorite-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),230px));justify-content:start;gap:12px;}
+.favorite-card{position:relative;min-height:132px;padding:16px;border-radius:16px;cursor:pointer;}
+.favorite-emoji{font-size:28px;display:block;margin-bottom:8px;}
+.favorite-card b{display:block;line-height:1.28;}
+.favorite-card .favorite-quicklinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.favorite-card .favorite-quicklinks button{font-size:11px;padding:6px 9px;}
+.favorite-card .favorite-icon-edit,.favorite-card .tile-order{cursor:default;}
+.head.maintenance-actions,.head.tech-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin:28px 0 14px;}
+.head.maintenance-actions h2,.head.tech-actions h2{margin:0;}
+.head.maintenance-actions .button-row,.head.tech-actions .button-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;}
+.head.maintenance-actions .button-row button,.head.tech-actions .button-row button{font-size:13px;line-height:1.2;padding:10px 8px;min-height:46px;}
+.pdf-toolbar{display:grid;grid-template-columns:1fr;gap:8px;background:#202324;border:1px solid var(--line);padding:10px;border-radius:13px;margin:12px 0;}
+.pdf-nav-tools,.pdf-zoom-tools,.pdf-search-tools{display:flex;align-items:center;gap:7px;min-width:0;}
+.pdf-nav-tools button,.pdf-zoom-tools button,.pdf-search-tools button{min-height:40px;padding:8px 11px;}
+.pdf-page-jump{display:flex;align-items:center;gap:7px;flex:1;min-width:0;}
+.pdf-page-jump input{width:64px;min-width:56px;text-align:center;padding:8px;}
+.pdf-page-jump span{white-space:nowrap;color:var(--muted);}
+.pdf-search-tools input{flex:1;min-width:0;}
+.pdf-page-wrap{padding:8px;max-height:calc(94dvh - 260px);}
+.pdf-page-wrap canvas{max-width:none;}
+@media(max-width:600px){
+ body{padding-top:0;}
+ header{padding-left:14px;padding-right:14px;min-height:calc(88px + env(safe-area-inset-top));height:auto;padding-bottom:10px;}
+ .brand{gap:8px;min-width:0;}.brand-name{font-size:clamp(15px,4.5vw,19px);letter-spacing:.12em;white-space:nowrap;}
+ .cruiser-mark{width:clamp(72px,21vw,112px);max-height:44px;}
+ .header-actions button{width:44px;height:44px;padding:0;}
+ main{padding:14px 14px 70px;}
+ #mainNav{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:15px 0 20px;}
+ #mainNav button{min-height:68px;padding:10px 6px;font-size:13px;flex-direction:column;gap:5px;}
+ #mainNav button span{font-size:19px;}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 34px;}
+ .metric{min-height:72px;padding:11px 12px;}
+ .metric small{font-size:9px;}
+ .metric b{font-size:19px;margin-top:5px;}
+ .favorite-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+ .favorite-card{min-height:120px;padding:13px;font-size:13px;}
+ .head.maintenance-actions .button-row,.head.tech-actions .button-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;}
+ .head.maintenance-actions .button-row button,.head.tech-actions .button-row button{font-size:11px;padding:8px 5px;}
+ #pdfViewer{width:calc(100vw - 16px);height:calc(100dvh - 18px);max-height:calc(100dvh - 18px);padding:14px;}
+ .pdf-toolbar{padding:8px;gap:7px;}
+ .pdf-nav-tools button,.pdf-zoom-tools button,.pdf-search-tools button{font-size:12px;min-height:38px;padding:7px 9px;}
+ .pdf-search-tools{flex-wrap:wrap;}.pdf-search-tools input{flex-basis:100%;}
+ .pdf-page-wrap{max-height:calc(100dvh - 330px);overflow:auto;}
+}
