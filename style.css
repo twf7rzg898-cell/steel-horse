@@ -280,3 +280,51 @@ header{z-index:100!important;isolation:isolate;}
  .interval-date span{font-size:8px;letter-spacing:.04em;}
  .interval-date strong{font-size:11px;}
 }
+/* Parts usage and shortage overview */
+.stock-history{margin:18px 0 24px;padding:18px;border:1px solid var(--accent-border);border-radius:18px;background:linear-gradient(145deg,var(--card),color-mix(in srgb,var(--card) 82%,var(--accent-wash)));}
+.stock-history-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px;}
+.stock-history-head h3{margin:3px 0 0;font-size:19px;}
+.stock-history-count{color:var(--muted);font-size:11px;}
+.stock-history-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px;}
+.stock-history-summary>div{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#10111255;}
+.stock-history-summary span,.stock-movement-meter span{display:block;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.07em;}
+.stock-history-summary b{display:block;margin-top:5px;font-size:16px;color:var(--orange);}
+.stock-section+.stock-section{margin-top:20px;}
+.stock-section h4{margin:0 0 9px;font-size:13px;}
+.stock-out-grid,.stock-movement-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:9px;}
+.stock-out-item{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:9px;width:100%;min-width:0;padding:12px!important;text-align:left;background:var(--card2)!important;color:var(--text)!important;border:1px solid var(--line)!important;border-radius:13px!important;white-space:normal!important;}
+.stock-item-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent-wash);font-size:18px;}
+.stock-item-info,.stock-item-status,.stock-movement-title{min-width:0;}
+.stock-item-info b,.stock-movement-title b{display:block;overflow-wrap:anywhere;}
+.stock-item-info small,.stock-item-status small,.stock-movement-title small{display:block;margin-top:3px;color:var(--muted);font-size:10px;line-height:1.35;}
+.stock-item-status{text-align:right;color:var(--orange);font-size:11px;font-weight:800;white-space:nowrap;}
+.stock-item-status small{font-weight:500;white-space:normal;}
+.stock-movement{position:relative;min-width:0;padding:13px;border:1px solid var(--line);border-radius:14px;background:var(--card2);}
+.stock-movement-top{display:flex;align-items:center;gap:9px;}
+.stock-movement-title{flex:1;}
+.stock-movement-manage{position:relative;}
+.stock-movement-manage>summary{list-style:none;display:grid;place-items:center;width:32px;height:32px;border:1px solid var(--line);border-radius:9px;color:var(--muted);cursor:pointer;font-weight:800;}
+.stock-movement-manage>summary::-webkit-details-marker{display:none;}
+.stock-movement-manage>div{position:absolute;z-index:5;right:0;top:calc(100% + 5px);width:max-content;padding:6px;border:1px solid var(--line);border-radius:10px;background:var(--card);box-shadow:0 8px 20px #0008;}
+.stock-movement-manage button{font-size:11px;padding:8px 10px!important;}
+.stock-movement-meter{display:flex;justify-content:space-between;gap:12px;margin:12px 0 7px;}
+.stock-movement-meter b{display:block;margin-top:3px;font-size:12px;}
+.stock-progress{height:6px;overflow:hidden;border-radius:99px;background:#080909;margin:7px 0;}
+.stock-progress span{display:block;height:100%;border-radius:inherit;background:var(--orange);}
+.stock-shortage{color:var(--danger-button-bg);font-size:10px;font-weight:700;}
+.stock-satisfied{color:var(--muted);font-size:10px;}
+.pdf-quicklinks{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);}
+.pdf-quicklinks>summary{list-style:none;color:var(--orange);font-size:11px;font-weight:750;cursor:pointer;}
+.pdf-quicklinks>summary::-webkit-details-marker{display:none;}
+.pdf-quicklink-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+.pdf-quicklink-list>span{display:flex;align-items:center;gap:4px;}
+@media(max-width:600px){
+ .stock-history{padding:13px;margin:14px 0 20px;}
+ .stock-history-summary{gap:5px;}
+ .stock-history-summary>div{padding:8px 7px;}
+ .stock-history-summary span{font-size:7px;}
+ .stock-history-summary b{font-size:13px;}
+ .stock-out-grid,.stock-movement-grid{grid-template-columns:1fr;}
+}
+.pdf-quicklinks>summary{padding:5px 0;}
+.pdf-quicklinks[open] .pdf-quicklink-list{padding-bottom:3px;}
