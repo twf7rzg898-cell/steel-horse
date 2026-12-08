@@ -410,3 +410,8 @@ header{z-index:100!important;isolation:isolate;}
 .interval-parts-disclosure .interval-part-stock{padding:9px}
 .interval-parts-disclosure .interval-part-values{gap:5px;margin-top:7px}
 .interval-complete{display:inline-flex!important;align-items:center;gap:6px}
+/* Keep iPhone form focus inside the modal instead of zooming the page behind it. */
+#modal,#favoritesDialog{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;}
+#modal input,#modal textarea,#modal select,#favoritesDialog input{font-size:16px!important;}
+#modal textarea{resize:none;}
+@media(max-width:600px){#modal,#favoritesDialog{top:calc(env(safe-area-inset-top,0px) + 10px);max-height:calc(100dvh - env(safe-area-inset-top,0px) - 20px);padding:16px}#modal input,#modal textarea,#modal select,#favoritesDialog input{font-size:16px!important}}
