@@ -420,3 +420,5 @@ header{z-index:100!important;isolation:isolate;}
 .spec-card .mini-actions button[data-delete-kind="spec"]{display:flex!important;visibility:visible!important;pointer-events:auto!important;}
 .spec-tile{cursor:pointer;min-height:84px;}
 .spec-tile:active{transform:scale(.99);}
+
+.spec-tile .spec-value,.spec-tile .spec-description,.spec-tile .spec-source{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-word}
