@@ -415,3 +415,6 @@ header{z-index:100!important;isolation:isolate;}
 #modal input,#modal textarea,#modal select,#favoritesDialog input{font-size:16px!important;}
 #modal textarea{resize:none;}
 @media(max-width:600px){#modal,#favoritesDialog{top:calc(env(safe-area-inset-top,0px) + 10px);max-height:calc(100dvh - env(safe-area-inset-top,0px) - 20px);padding:16px}#modal input,#modal textarea,#modal select,#favoritesDialog input{font-size:16px!important}}
+/* Ensure the technical-value action menu exposes both edit and delete controls clearly. */
+.spec-card .mini-actions{max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain;}
+.spec-card .mini-actions button[data-delete-kind="spec"]{display:flex!important;visibility:visible!important;pointer-events:auto!important;}
