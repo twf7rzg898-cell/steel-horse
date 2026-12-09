@@ -1,4 +1,4 @@
-const CACHE='steel-horse-shell-v49';
+const CACHE='steel-horse-shell-v51';
 const FILES=['./','./index.html','./style.css','./app.js','./manifest.json','./icon.svg','./icon-180.png','./icon-192.png','./icon-512.png','./user-cruiser.png','./user-app-icon.png','./steel-horse-mark.svg','./vendor/pdf.mjs','./vendor/pdf.worker.mjs'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('steel-horse-shell-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
@@ -12,6 +12,7 @@ self.addEventListener('fetch',event=>{
   const fresh=await fetch(event.request);if(sameOrigin&&fresh.ok)caches.open(CACHE).then(cache=>cache.put(event.request,fresh.clone()));return fresh
  })());
 });
+
 
 
 
