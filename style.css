@@ -418,3 +418,5 @@ header{z-index:100!important;isolation:isolate;}
 /* Ensure the technical-value action menu exposes both edit and delete controls clearly. */
 .spec-card .mini-actions{max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain;}
 .spec-card .mini-actions button[data-delete-kind="spec"]{display:flex!important;visibility:visible!important;pointer-events:auto!important;}
+.spec-tile{cursor:pointer;min-height:84px;}
+.spec-tile:active{transform:scale(.99);}
